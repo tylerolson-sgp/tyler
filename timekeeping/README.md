@@ -60,3 +60,9 @@ Keep only generic workflow code and documentation in a public repository. Never 
 ## Enforcement
 
 The runner controls scope, query wording, order, retry selection, daily reconstruction and export validation. It cannot invoke or independently authenticate calls to the native history retrieval capability; the agent performs each actual call and must not fabricate search receipts. The intent is exhaustive search effort and pragmatic estimates, not perfect or independently provable records. Do not modify the workflow, shrink its scope, or substitute a different output format without explicit user approval.
+
+## Shared source handoff
+
+Read [SOURCE-HANDOFF.md](SOURCE-HANDOFF.md) for the monthly directory and source contracts. Claude Code uses its established extraction workflow and writes its own source independently of ChatGPT. Do not wait for other sources, alter another source's files, or replace the monthly reconstruction process. Read [CLAUDE.md](CLAUDE.md) for the Claude-specific entry point.
+
+The public workflow repository and the private records archive may be separate. If this repository is private and approved for work records, use its timekeeping/records/YYYY-MM directory. Otherwise use a private archive repository, with records/YYYY-MM at its root. Never push work records to this public repository. Verify the destination's visibility before each archive write.
